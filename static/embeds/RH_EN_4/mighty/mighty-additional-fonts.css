@@ -1,0 +1,71 @@
+
+@font-face {
+  font-family: 'Meedori Sans Font';
+  src: url('../lib/fonts/_7apAnZ50npBNhQN-MeedoriSansLight.woff') format('woff');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Meedori Sans Font';
+  src: url('../lib/fonts/Pr0dy00_rFDNalVk-MeedoriSansBold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Meedori Sans Font';
+  src: url('../lib/fonts/sWrzJWg52eNWdZkD-MeedoriSansRegular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Open Sans';
+  src: url('../lib/fonts/OpenSans-Italic.woff') format('woff');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Open Sans';
+  src: url('../lib/fonts/OpenSans-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Open Sans';
+  src: url('../lib/fonts/OpenSans-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Open Sans';
+  src: url('../lib/fonts/OpenSans-Light.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Open Sans 1';
+  src: url('../lib/fonts/81Ggg4x4q1Lq_v-9-OpenSans-SemiBoldItalic.woff') format('woff');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Open Sans 1';
+  src: url('../lib/fonts/1ktNF7pU0xShtgfK-OpenSans-SemiBold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Open Sans 1';
+  src: url('../lib/fonts/6Kh22RttfuKvqXvz-OpenSans-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+
